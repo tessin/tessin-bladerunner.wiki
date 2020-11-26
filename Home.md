@@ -6,6 +6,7 @@
 * FileSelector
 * Radiobuttons
 * Select 
+* TextArea
 
 ## Framework
 
