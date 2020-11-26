@@ -16,4 +16,7 @@
   * Roboto 😄 
 * Paging
 * Filters
+* BladeBuilders
+   * SimpleDisplay
+* "Loading..." when rendering a blade.
 * 
