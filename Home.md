@@ -11,5 +11,8 @@
 
 * Validators
 * Styling
+  * Headers with delete and refresh
+  * Roboto 😄 
 * Paging
 * Filters
+* 
