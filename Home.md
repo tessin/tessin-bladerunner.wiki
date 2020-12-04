@@ -7,6 +7,7 @@
 * Radiobuttons
 * Select 
 * TextArea
+* EnumList
 
 ## Framework
 
