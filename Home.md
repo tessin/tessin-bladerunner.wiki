@@ -16,9 +16,6 @@
   * Headers with delete and refresh
   * Roboto 😄 
 * Paging
-* Try catch on blade rendering
 * Filters
 * BladeBuilders
-   * SimpleDisplay
 * "Loading..." when rendering a blade.
-* 
