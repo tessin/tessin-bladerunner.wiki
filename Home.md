@@ -2,11 +2,7 @@
 
 ## Controls
 
-* Checkbox
-* FileSelector
 * Radiobuttons
-* Select 
-* TextArea
 * EnumList
 
 ## Framework
@@ -19,3 +15,13 @@
 * Filters
 * BladeBuilders
 * "Loading..." when rendering a blade.
+
+## API
+
+* PopTo without refresh.
+
+## Bugs
+
+* Adding a new element to DataList isn't working. 
+
+
