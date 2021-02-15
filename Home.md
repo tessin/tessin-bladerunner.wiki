@@ -9,19 +9,11 @@
 
 * Validators
 * Styling
-  * Headers with delete and refresh
+  * Headers with close and refresh
   * Roboto 😄 
 * Paging
 * Filters
-* BladeBuilders
 * "Loading..." when rendering a blade.
 
-## API
-
-* PopTo without refresh.
-
-## Bugs
-
-* Adding a new element to DataList isn't working. 
 
 
